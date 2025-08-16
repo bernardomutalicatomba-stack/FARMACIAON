@@ -1,0 +1,119 @@
+/* ======= RESET BÁSICO ======= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+/* ======= CONTAINER PRINCIPAL ======= */
+.gestao-utilizadores {
+    padding: 20px;
+    background: #f4f6f9;
+    min-height: 100vh;
+}
+
+/* ======= TÍTULO ======= */
+.gestao-utilizadores h2 {
+    font-size: 26px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* ======= BOTÃO ADICIONAR ======= */
+.btn-adicionar {
+    display: inline-block;
+    padding: 10px 15px;
+    background: #28a745;
+    color: white;
+    font-weight: bold;
+    border-radius: 5px;
+    text-decoration: none;
+    margin-bottom: 15px;
+    transition: background 0.3s ease;
+}
+
+.btn-adicionar:hover {
+    background: #218838;
+}
+
+/* ======= TABELA ======= */
+.table-container {
+    overflow-x: auto;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.table-container table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 800px;
+}
+
+.table-container th,
+.table-container td {
+    padding: 12px 15px;
+    text-align: left;
+}
+
+.table-container th {
+    background: #007bff;
+    color: white;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.table-container tr:nth-child(even) {
+    background: #f9f9f9;
+}
+
+.table-container tr:hover {
+    background: #eef4ff;
+}
+
+/* ======= BOTÕES DE AÇÃO ======= */
+.btn-editar, .btn-excluir {
+    padding: 6px 12px;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: bold;
+    text-decoration: none;
+    color: white;
+    transition: 0.3s;
+}
+
+.btn-editar {
+    background: #ffc107;
+}
+
+.btn-editar:hover {
+    background: #e0a800;
+}
+
+.btn-excluir {
+    background: #dc3545;
+}
+
+.btn-excluir:hover {
+    background: #c82333;
+}
+
+/* ======= RESPONSIVIDADE ======= */
+@media (max-width: 768px) {
+    .gestao-utilizadores h2 {
+        font-size: 20px;
+    }
+
+    .btn-adicionar {
+        display: block;
+        width: 100%;
+        text-align: center;
+        margin-bottom: 15px;
+    }
+
+    .table-container table {
+        min-width: 100%;
+    }
+}
